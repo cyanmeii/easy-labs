@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="NekoBL/NekoBL.csproj" Id="b56ad961-ef48-47e9-962e-ee307d1f8963" />
+  <Project Path="NekoConsole/NekoConsole.csproj" Id="5f7a2370-1bd9-47c0-be3f-f13d1c261328" />
+  <Project Path="NekoDAL/NekoDAL.csproj" Id="7cde6304-9240-4f34-bfd6-e5f7dbe38365" />
+  <Project Path="NekoModel/NekoModel.csproj" Id="acde6594-6dd1-4010-9dea-a39d4f31fae5" />
+  <Project Path="NekoPresenter/NekoPresenter.csproj" Id="e11f27af-5c55-476c-8d07-6767af5e7334" />
+  <Project Path="NekoShared/NekoShared.csproj" Id="9665febf-820b-450c-a02f-e0d44ab1eeed" />
+  <Project Path="NekoTaliaRemake_WinForms/NekoTaliaRemake_WinForms.csproj" />
+</Solution>
