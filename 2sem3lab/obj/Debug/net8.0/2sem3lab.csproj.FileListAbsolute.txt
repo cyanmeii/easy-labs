@@ -1,0 +1,14 @@
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.AssemblyInfo.cs
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\2sem3lab\bin\Debug\net8.0\2sem3lab.exe
+C:\Users\admin\source\repos\2sem3lab\bin\Debug\net8.0\2sem3lab.deps.json
+C:\Users\admin\source\repos\2sem3lab\bin\Debug\net8.0\2sem3lab.runtimeconfig.json
+C:\Users\admin\source\repos\2sem3lab\bin\Debug\net8.0\2sem3lab.dll
+C:\Users\admin\source\repos\2sem3lab\bin\Debug\net8.0\2sem3lab.pdb
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.dll
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\refint\2sem3lab.dll
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.pdb
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\2sem3lab.genruntimeconfig.cache
+C:\Users\admin\source\repos\2sem3lab\obj\Debug\net8.0\ref\2sem3lab.dll
